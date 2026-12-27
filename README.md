@@ -12,9 +12,17 @@ A rigged Santa outfit with a red coat, gold trim, a curled wool pom-pom, a full 
   <img src="Preview.jpg" width="440" alt="Noël outfit shown without a robot, with curled white wool, a red coat, gold spectacles and boots">
 </p>
 
-## Get the models
+## Quick start
 
-For a direct download, choose **Noel-1.0-CC0.zip** in [Releases](https://github.com/robotsimguy/santa_costume/releases/tag/v1.0.0). It includes both models and the simulation data. GitHub’s automatic source archives can omit the model files.
+1. **[Download the outfit ZIP](https://github.com/robotsimguy/santa_costume/releases/download/v1.0.0/Noel-1.0-CC0.zip)** and unzip it.
+2. Open **Noel/Noel.blend** in Blender 5.3, or **Noel/Noel.usd** in an OpenUSD viewer.
+3. In Blender, select the **Noel** armature, switch to **Pose Mode** and rotate the head bone. The glasses, beard and hat follow it.
+
+No Python package, Git or GPU solver is needed to open the outfit. For live cloth and hair, see [Optional simulation](#optional-simulation).
+
+Choose the named ZIP in [Releases](https://github.com/robotsimguy/santa_costume/releases/tag/v1.0.0). GitHub’s automatic source archives can omit the model files.
+
+### Optional Git checkout
 
 To work from a clone, [install Git LFS](https://git-lfs.com/) and run
 
